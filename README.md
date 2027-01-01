@@ -133,7 +133,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 **Employers with the most open roles:** Bank of America (4), Fifth Third (3), Point72 (3), Voya Financial (3), Ares Management (2), BNY (2). 49 postings state pay and 4 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/credit-analyst-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/credit-analyst-jobs/issues/new?template=role.yml).
 
 ## How to read this list
 
@@ -145,7 +145,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=credit-analyst-jobs&utm_content=credit-analyst-jobs.sheet)).
-- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=credit-analyst-jobs&utm_content=credit-analyst-jobs.calendar) for Google, Apple or Outlook.
+- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=credit-analyst-jobs&utm_content=credit-analyst-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=credit-analyst-jobs&utm_content=credit-analyst-jobs.answers).
 
 Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=credit-analyst-jobs&utm_content=credit-analyst-jobs.trial) with a Google account, no card.
