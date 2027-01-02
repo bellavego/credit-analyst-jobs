@@ -6,13 +6,15 @@ Credit analyst, credit associate, underwriter and credit officer jobs in the US 
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=credit-analyst-jobs&utm_content=credit-analyst-jobs.top-account).** Free account with Google, no card. You need it to apply.
 
-**Posted since Dec 22: 16 jobs**
+**Recent free jobs**
 
 - [Analyst, Private Credit Investments](https://www.bellavego.com/jobs/brio-real-estate-analyst-private-credit-investments-053e047?utm_source=github&utm_medium=list&utm_campaign=credit-analyst-jobs&utm_content=credit-analyst-jobs.top-free) · Brio Real Estate · Atlanta, GA +1 · 1+ yr · posted Dec 28
-- [Senior Research Analyst - Non-Investment Grade Credit](https://www.bellavego.com/jobs/neuberger-berman-senior-research-analyst-non-investment-grade-credit-0c10212?utm_source=github&utm_medium=list&utm_campaign=credit-analyst-jobs&utm_content=credit-analyst-jobs.top-free) · Neuberger Berman · Chicago, IL · 5+ yrs · $175K-$225K a year · posted Dec 29
+- [Underwriting Analyst](https://www.bellavego.com/jobs/greystone-underwriting-analyst-3cf0909?utm_source=github&utm_medium=list&utm_campaign=credit-analyst-jobs&utm_content=credit-analyst-jobs.top-free) · Greystone · Warrenton, VA · 0-2 yrs (est.) · $70K a year · posted Dec 18
+- [2028 Credit Summer Analyst](https://www.bellavego.com/jobs/bain-capital-2028-credit-summer-analyst-314582f?utm_source=github&utm_medium=list&utm_campaign=credit-analyst-jobs&utm_content=credit-analyst-jobs.top-free) · Bain Capital · Boston, MA · Summer 2028 · $109K yearly rate · posted Nov 24
 - [Investment Analyst Opportunistic Credit](https://www.bellavego.com/jobs/pimco-investment-analyst-opportunistic-credit-7bbec0b?utm_source=github&utm_medium=list&utm_campaign=credit-analyst-jobs&utm_content=credit-analyst-jobs.top-free) · PIMCO · Newport Beach, CA · 2+ yrs · $135K-$240K a year · posted Dec 24
-- [Senior Associate, Private Credit Investment Analytics](https://www.bellavego.com/jobs/national-life-group-senior-associate-private-credit-investment-analytics-9e5a84d?utm_source=github&utm_medium=list&utm_campaign=credit-analyst-jobs&utm_content=credit-analyst-jobs.top-free) · National Life Group · Addison, TX +2 · 4+ yrs · $141K-$206K a year · posted Dec 24
 - [Senior Financial Analyst, Real Estate Analytics and Underwriting](https://www.bellavego.com/jobs/kimco-realty-senior-financial-analyst-real-estate-analytics-and-underwriting-43e7750?utm_source=github&utm_medium=list&utm_campaign=credit-analyst-jobs&utm_content=credit-analyst-jobs.top-free) · Kimco Realty · Jericho, NY +1 · 3+ yrs (est.) · $80K-$90K a year · posted Dec 23
+
+**In college?** Class of 2029: [summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships). Class of 2028: [summer 2027 internships](https://github.com/bellavego/private-credit-internships-2027). Class of 2027: [first jobs](https://github.com/bellavego/finance-new-grad-2027).
 
 **Closing in the next 60 days (3 jobs)**
 
@@ -145,6 +147,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=credit-analyst-jobs&utm_content=credit-analyst-jobs.sheet)).
+- [Finance interview questions](https://github.com/bellavego/finance-interview-questions): practice questions with worked answers, by topic.
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=credit-analyst-jobs&utm_content=credit-analyst-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=credit-analyst-jobs&utm_content=credit-analyst-jobs.answers).
 
